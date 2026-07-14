@@ -1,7 +1,7 @@
 Key,Value
-LevelAUrl,https://yourusername.github.io/GermanGrammarDatabase/LevelA.txt
+LevelAUrl,https://anujgamedeveloper.github.io/GermanGrammarDatabase/LevelA.txt
 LevelAMaxWords,100
-LevelBUrl,https://yourusername.github.io/GermanGrammarDatabase/LevelB.txt
-LevelBMaxWords,200
-LevelCUrl,https://yourusername.github.io/GermanGrammarDatabase/LevelC.txt
-LevelCMaxWords,300
+LevelBUrl,https://anujgamedeveloper.github.io/GermanGrammarDatabase/LevelB.txt
+LevelBMaxWords,100
+LevelCUrl,https://anujgamedeveloper.github.io/GermanGrammarDatabase/LevelC.txt
+LevelCMaxWords,100
